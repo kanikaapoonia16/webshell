@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <title>WebShell — Email Threat Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="WebShell home">
+        <span class="brand-mark">W<span>·</span></span>
+        <span><b>WebShell</b><small>THREAT INTELLIGENCE</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="overview"><span>▦</span> Overview</button>
+        <button class="nav-item" data-view="scanner"><span>⌕</span> Email scanner</button>
+        <button class="nav-item" data-view="voice"><span>◉</span> Voice assistant <em>NEW</em></button>
+        <button class="nav-item" data-view="evidence"><span>⬡</span> Evidence vault</button>
+        <button class="nav-item" data-view="activity"><span>◷</span> Activity log</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="privacy-card"><span class="green-dot"></span><b>Local-first mode</b><p>Your demo data stays in this browser. No email content is uploaded.</p><div class="privacy-line"><span></span></div><small>PRIVACY STATUS <b>PROTECTED</b></small></div>
+        <div class="profile"><div class="avatar">CM</div><div><b>Cipher Mind</b><small>Analyst workspace</small></div><span class="profile-dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn">☰</button>
+        <div class="crumb">Workspace <span>/</span> <b id="crumbTitle">Overview</b></div>
+        <div class="top-actions"><span class="system-status"><i></i> ALL SYSTEMS NOMINAL</span><button class="icon-btn" title="Notifications">♧</button><div class="top-avatar">CM</div></div>
+      </header>
+
+      <section class="view active-view" id="overview">
+        <div class="welcome-row"><div><div class="eyebrow">MONDAY, DECEMBER 21, 2026 <span class="live-pill">● LIVE DEMO</span></div><h1>Security overview</h1><p class="muted">A clear picture of your email threat environment.</p></div><button class="primary-btn" data-goto="scanner">＋ Scan an email</button></div>
+        <div class="hero-banner"><div class="hero-copy"><div class="eyebrow light">CIPHER MIND INTELLIGENCE</div><h2>Stay ahead of the<br><span>next threat.</span></h2><p>Scan suspicious emails, explore privacy-preserving threat signals, and create tamper-evident evidence records.</p><button class="white-btn" data-goto="scanner">Start email scan <span>↗</span></button></div><div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="shield">⬡<span>✓</span></div><div class="float-tag tag-a">AI ANALYSIS <b>ACTIVE</b></div><div class="float-tag tag-b">EVIDENCE <b>SEALED</b></div><div class="spark s1">✦</div><div class="spark s2">✧</div></div></div>
+        <div class="section-heading"><div><h3>Threat activity</h3><p class="muted">Demo metrics update when you scan an email.</p></div><span class="subtle-label">LAST 30 DAYS</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Emails scanned</span><span class="stat-icon blue">⌕</span></div><strong id="scannedCount">128</strong><small><span class="up">↑ 12%</span> compared to last month</small><div class="mini-bars"><i style="height:28%"></i><i style="height:43%"></i><i style="height:35%"></i><i style="height:58%"></i><i style="height:49%"></i><i style="height:76%"></i><i style="height:88%"></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Threats detected</span><span class="stat-icon red">⌁</span></div><strong id="threatCount">09</strong><small><span class="red-text">Needs attention</span> across scanned emails</small><div class="stat-track"><span style="width:34%"></span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Evidence records</span><span class="stat-icon purple">⬡</span></div><strong id="evidenceCount">06</strong><small>Hash records created in this demo</small><div class="stat-track purple-track"><span style="width:62%"></span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Privacy status</span><span class="stat-icon green">⌑</span></div><strong class="status-word">Protected</strong><small>Raw location data is not displayed</small><div class="secure-indicator"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        </div>
+        <div class="lower-grid"><article class="panel"><div class="panel-heading"><div><h3>Recent scans</h3><p class="muted">Latest email analysis results</p></div><button class="text-btn" data-goto="activity">View activity ↗</button></div><div id="recentScans" class="scan-list"><div class="scan-row"><div class="mail-icon">✉</div><div class="scan-info"><b>Account verification required</b><small>support@secure-notice.example · 4 min ago</small></div><span class="risk high">HIGH RISK</span></div><div class="scan-row"><div class="mail-icon">✉</div><div class="scan-info"><b>Monthly team newsletter</b><small>updates@company.example · 2 hours ago</small></div><span class="risk safe">LOW RISK</span></div><div class="scan-row"><div class="mail-icon">✉</div><div class="scan-info"><b>Unusual sign-in attempt</b><small>alert@identity-check.example · Yesterday</small></div><span class="risk medium">MEDIUM</span></div></div></article>
+        <article class="panel insight-panel"><div class="panel-heading"><div><h3>Intelligence snapshot</h3><p class="muted">What WebShell looks for</p></div><span class="sparkle">✦</span></div><div class="insight-item"><span class="insight-icon">↗</span><div><b>Sender authenticity</b><p>Domain mismatch, spoofing signals and sender reputation.</p></div></div><div class="insight-item"><span class="insight-icon">⌁</span><div><b>Social engineering</b><p>Urgency, impersonation and suspicious requests.</p></div></div><div class="insight-item"><span class="insight-icon">◎</span><div><b>Link & attachment risk</b><p>Lookalike URLs and potentially unsafe file types.</p></div></div></article></div>
+      </section>
+
+      <section class="view" id="scanner">
+        <div class="page-heading"><div><div class="eyebrow">THREAT DETECTION</div><h1>Email scanner</h1><p class="muted">Inspect a suspicious message and generate a readable threat briefing.</p></div><span class="local-badge"><i></i> LOCAL DEMO</span></div>
+        <div class="scanner-layout"><article class="panel scan-form-panel"><div class="panel-heading"><div><h3>Submit an email</h3><p class="muted">Paste the email details below for analysis.</p></div><span class="step-count">01 / 02</span></div><label for="sender">Sender email</label><input id="sender" type="email" placeholder="example@domain.com" value="security-alert@paypaI-support.example"><label for="subject">Email subject</label><input id="subject" placeholder="Enter subject" value="Urgent: Verify your account immediately"><label for="emailBody">Email content</label><textarea id="emailBody" rows="8" placeholder="Paste the email body here...">Dear Customer,
+
+Your account will be suspended today. Verify your details immediately to avoid losing access.
+
+Click here to confirm your password and banking information:
+http://paypaI-security-check.example/verify
+
+Thank you,
+Account Security Team</textarea><div class="form-note"><span>ⓘ</span> Use sample or fictional email content. This front-end demo does not send data to a server.</div><button class="primary-btn full-btn" id="analyzeBtn">✦ Analyze email <span>→</span></button></article>
+        <article class="panel scan-side"><div class="side-visual"><div class="scan-ring"><span>⌕</span></div><div class="scan-pulse"></div></div><h3>AI-assisted threat triage</h3><p class="muted">WebShell checks message signals and presents a risk summary to help an analyst investigate.</p><div class="check-row"><span>✓</span> Sender and domain indicators</div><div class="check-row"><span>✓</span> Urgency and social engineering</div><div class="check-row"><span>✓</span> Suspicious links and requests</div><div class="disclaimer">Prototype note: results are heuristic demo output, not a live AI verdict or a substitute for security review.</div></article></div>
+        <div id="analysisResult" class="panel result-panel hidden"><div class="result-head"><div><div class="eyebrow">ANALYSIS COMPLETE</div><h3>Threat assessment</h3></div><span id="resultRisk" class="risk high">HIGH RISK</span></div><div class="result-summary" id="resultSummary"></div><div class="result-columns"><div><span class="result-label">RISK SCORE</span><strong id="riskScore">87<span>/100</span></strong><div class="score-track"><i id="scoreFill"></i></div></div><div><span class="result-label">DETECTED SIGNALS</span><ul id="signals"></ul></div><div><span class="result-label">PRIVACY-PRESERVING GEO</span><p class="geo-value">Location not exposed</p><small>GeoHash / ZKP integration placeholder</small></div></div><div class="result-actions"><button class="primary-btn" id="saveEvidence">⬡ Create evidence record</button><button class="secondary-btn" data-goto="voice">Ask voice assistant</button></div></div>
+      </section>
+
+      <section class="view" id="voice">
+        <div class="page-heading"><div><div class="eyebrow">HANDS-FREE INTELLIGENCE</div><h1>Voice assistant</h1><p class="muted">Ask about scan results in your preferred language.</p></div><span class="local-badge"><i></i> BROWSER VOICE</span></div>
+        <div class="voice-layout"><article class="panel voice-panel"><div class="voice-top"><span class="voice-status"><i></i> READY TO LISTEN</span><span class="voice-wave">▂ ▄ ▆ ▄ ▂</span></div><div class="voice-orb-wrap"><div class="voice-orb"><span>◉</span></div><div class="voice-orbit"></div></div><h2>How can I help<br>you today?</h2><p class="muted">Tap the microphone and ask a question about email threats.</p><select id="voiceLanguage" aria-label="Voice language"><option value="hi-IN">हिन्दी (Hindi)</option><option value="en-IN">English (India)</option><option value="bn-IN">বাংলা (Bengali)</option><option value="ta-IN">தமிழ் (Tamil)</option><option value="te-IN">తెలుగు (Telugu)</option><option value="mr-IN">मराठी (Marathi)</option></select><button class="mic-btn" id="micBtn" aria-label="Start voice input">🎙</button><small id="voiceHint">Click to speak · microphone permission may be required</small></article><article class="panel conversation-panel"><div class="panel-heading"><div><h3>Conversation</h3><p class="muted">Your local demo session</p></div><button class="text-btn" id="clearChat">Clear</button></div><div id="chatMessages" class="chat-messages"><div class="assistant-message"><span class="bot-avatar">W</span><div><b>WebShell Assistant</b><p>Namaste! I can help explain email risk indicators, scan summaries and evidence records. Try one of the prompts below.</p></div></div></div><div class="prompt-list"><button class="prompt-chip">Is the latest email suspicious?</button><button class="prompt-chip">Explain phishing in simple words</button><button class="prompt-chip">How is evidence protected?</button></div><form id="chatForm" class="chat-input"><input id="chatInput" placeholder="Ask WebShell anything..." autocomplete="off"><button type="submit">↑</button></form><small class="chat-note">Voice recognition uses your browser's speech service when supported. The assistant response is a local prototype.</small></article></div>
+      </section>
+
+      <section class="view" id="evidence">
+        <div class="page-heading"><div><div class="eyebrow">FORENSIC INTELLIGENCE</div><h1>Evidence vault</h1><p class="muted">Review demo evidence records and their integrity hashes.</p></div><span class="chain-badge">⬡ CHAIN-READY FORMAT</span></div>
+        <div class="evidence-banner"><div class="evidence-symbol">⬡</div><div><b>Evidence integrity layer</b><p>Each record receives a SHA-256 digest in this browser demo. Hyperledger Fabric anchoring is a planned integration and is not connected here.</p></div><span class="tag-outline">TAMPER-EVIDENT DESIGN</span></div>
+        <article class="panel"><div class="panel-heading"><div><h3>Evidence records</h3><p class="muted">Records generated from your email scans</p></div><span class="record-count" id="recordCount">0 RECORDS</span></div><div class="table-wrap"><table><thead><tr><th>RECORD</th><th>EMAIL SUBJECT</th><th>RISK</th><th>SHA-256 HASH</th><th>STATUS</th></tr></thead><tbody id="evidenceRows"><tr class="empty-row"><td colspan="5">No evidence records yet. Analyze an email and create a record to begin.</td></tr></tbody></table></div></article>
+      </section>
+
+      <section class="view" id="activity">
+        <div class="page-heading"><div><div class="eyebrow">AUDIT TRAIL</div><h1>Activity log</h1><p class="muted">A chronological view of actions in this browser session.</p></div><button class="secondary-btn" id="exportLog">↓ Export CSV</button></div>
+        <article class="panel"><div class="panel-heading"><div><h3>Recent activity</h3><p class="muted">Scan and evidence events</p></div><span class="record-count" id="activityCount">3 EVENTS</span></div><div id="activityList" class="activity-list"><div class="activity-row"><span class="activity-dot blue-dot"></span><div><b>Workspace opened</b><small>WebShell demo session started</small></div><time>Just now</time></div><div class="activity-row"><span class="activity-dot green-dot-bg"></span><div><b>Privacy mode enabled</b><small>Local-first demo status active</small></div><time>Just now</time></div><div class="activity-row"><span class="activity-dot purple-dot"></span><div><b>Threat intelligence loaded</b><small>Sample dashboard data displayed</small></div><time>Just now</time></div></div></article>
+      </section>
+      <footer class="footer"><span>© 2026 Cipher Mind · WebShell</span><span>Prototype interface <b>•</b> Local-first concept</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
